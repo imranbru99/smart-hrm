@@ -1,7 +1,7 @@
 # 🚀 Enterprise HRMS — Production-Ready Human Resource Management System
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 11">
+  <img src="https://img.shields.io/badge/Laravel-13.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 13">
   <img src="https://img.shields.io/badge/PHP-8.3+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.3">
   <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/Alpine.js-3.x-8BC0D0?style=for-the-badge&logo=alpine.dot.js&logoColor=white" alt="Alpine.js">
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
 </p>
 
-A state-of-the-art, modular, and production-ready **Human Resource Management System (HRMS)** engineered with **Laravel 11**, **Tailwind CSS**, and **Alpine.js**. Designed for high-growth enterprise organizations, this platform delivers a seamless, reactive user experience without the overhead of heavy JavaScript SPAs (no Vue, React, or Livewire — pure **Blade + Alpine.js** micro-interactions).
+A state-of-the-art, modular, and production-ready **Human Resource Management System (HRMS)** engineered with **Laravel 13**, **Tailwind CSS**, and **Alpine.js**. Designed for high-growth enterprise organizations, this platform delivers a seamless, reactive user experience without the overhead of heavy JavaScript SPAs (no Vue, React, or Livewire — pure **Blade + Alpine.js** micro-interactions).
 
 ---
 
@@ -69,7 +69,7 @@ A state-of-the-art, modular, and production-ready **Human Resource Management Sy
 
 ## 🛠️ Tech Stack & Architecture
 
-- **Backend Framework**: [Laravel 11](https://laravel.com) (PHP 8.3+)
+- **Backend Framework**: [Laravel 13](https://laravel.com) (PHP 8.3+)
 - **Database**: MySQL 8.0+ / MariaDB
 - **Frontend Styling**: Vanilla **Tailwind CSS 3.4** (compiled via Vite)
 - **Frontend Interactivity**: **Alpine.js 3.x** (for dropdowns, modals, tabs, live search, and dynamic form builders)
@@ -93,7 +93,7 @@ Make sure your local environment meets the following requirements:
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/your-username/enterprise-hrms.git
+   git clone https://github.com/imranbru99/smart-hrm.git
    cd enterprise-hrms
    ```
 
